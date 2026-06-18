@@ -24,9 +24,9 @@ const PROPIEDADES = [
     banos: 2,
     destacado: "Av. Peñuelas, Peñuelas",
     descripcion: "Departamento amueblado y equipado en Floresta, sobre Av. Peñuelas. Cuenta con sala, comedor, cocina equipada, recámaras con clóset y baños completos. Listo para mudarte, con buen equipamiento en cada espacio.",
-    mapa: "https://www.google.com/maps/search/?api=1&query=Av.+Pe%C3%B1uelas+19,+Pe%C3%B1uelas,+76148+Santiago+de+Quer%C3%A9taro,+Qro.",
-    lat: 20.5723,
-    lng: -100.4203,
+    mapa: "https://www.google.com/maps/search/?api=1&query=20.627888,-100.399341",
+    lat: 20.627888,
+    lng: -100.399341,
     fotos: [
       "floresta-1.jpg",
       "floresta-2.jpg",
@@ -72,8 +72,8 @@ const PROPIEDADES = [
     destacado: "Entre Sombrerete y Pie de la Cuesta",
     descripcion: "Duplex en planta alta con 2 recámaras y alcoba, 1 baño, lavandería cerrada con lavadora y estacionamiento para 1 auto, en condominio con portón eléctrico. Ubicado en Cipreses, entre Sombrerete y Pie de la Cuesta.",
     mapa: "https://maps.app.goo.gl/K1pyvX7uPcVhDSYR9",
-    lat: 20.587,
-    lng: -100.396,
+    lat: 20.631998,
+    lng: -100.411966,
     fotos: [
       "cipreses-1.jpg",
       "cipreses-2.jpg",
